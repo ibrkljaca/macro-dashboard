@@ -5,9 +5,9 @@
  "izvor": "Eurostat (HICP)",
  "jedinica": "posto",
  "prikaz": "razina",
- "zadnje_razdoblje": "2026-10",
- "zadnja_vrijednost": 4.0,
- "promjena": 0.2,
+ "zadnje_razdoblje": "2026-11",
+ "zadnja_vrijednost": 3.7,
+ "promjena": -0.3,
  "razine": [
   {
    "t": "2015-01",
@@ -576,6 +576,10 @@
   {
    "t": "2026-10",
    "v": 4.0
+  },
+  {
+   "t": "2026-11",
+   "v": 3.7
   }
  ],
  "god_stope": [],

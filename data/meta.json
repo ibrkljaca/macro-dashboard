@@ -1,59 +1,86 @@
 {
- "azurirano": "2026-11-30T16:23:30+00:00",
- "uspjelo": 1,
+ "azurirano": "2026-12-01T23:19:25+00:00",
+ "uspjelo": 10,
  "zastarjelo": 1,
- "palo": 9,
+ "palo": 0,
  "pokazatelji": [
   {
    "id": "ind_proizvodnja",
-   "status": "greska",
-   "poruka": "sts_inpr_m: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-09",
+   "kasni_mjeseci": 3,
+   "izvor": "sts_inpr_m",
+   "stopa": "sluzbeno: sts_inpr_m"
   },
   {
    "id": "maloprodaja",
-   "status": "greska",
-   "poruka": "sts_trtu_m: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-09",
+   "kasni_mjeseci": 3,
+   "izvor": "sts_trtu_m",
+   "stopa": "sluzbeno: sts_trtu_m"
   },
   {
    "id": "gradjevinarstvo",
-   "status": "greska",
-   "poruka": "sts_copr_m: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-09",
+   "kasni_mjeseci": 3,
+   "izvor": "sts_copr_m",
+   "stopa": "sluzbeno: sts_copr_m"
   },
   {
    "id": "izvoz",
-   "status": "greska",
-   "poruka": "ei_eteu27_2020_m: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-09",
+   "kasni_mjeseci": 3,
+   "izvor": "ei_eteu27_2020_m",
+   "stopa": "izracunato"
   },
   {
    "id": "uvoz",
-   "status": "greska",
-   "poruka": "ei_eteu27_2020_m: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-09",
+   "kasni_mjeseci": 3,
+   "izvor": "ei_eteu27_2020_m",
+   "stopa": "izracunato"
   },
   {
    "id": "hicp_hr",
-   "status": "greska",
-   "poruka": "prc_hicp_minr: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-11",
+   "kasni_mjeseci": 1,
+   "izvor": "prc_hicp_minr",
+   "stopa": "izracunato"
   },
   {
    "id": "hicp_temeljna",
-   "status": "greska",
-   "poruka": "prc_hicp_minr: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-11",
+   "kasni_mjeseci": 1,
+   "izvor": "prc_hicp_minr",
+   "stopa": "izracunato"
   },
   {
    "id": "hicp_ea",
-   "status": "greska",
-   "poruka": "prc_hicp_minr: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-11",
+   "kasni_mjeseci": 1,
+   "izvor": "prc_hicp_minr",
+   "stopa": "izracunato"
   },
   {
    "id": "esi",
-   "status": "greska",
-   "poruka": "ei_bssi_m_r2: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "zadnje_razdoblje": "2026-11",
+   "kasni_mjeseci": 1,
+   "izvor": "ei_bssi_m_r2",
+   "stopa": "izracunato"
   },
   {
    "id": "stambeni_krediti",
    "status": "ok",
    "zadnje_razdoblje": "2026-09",
-   "kasni_mjeseci": 2,
+   "kasni_mjeseci": 3,
    "izvor": "M.HR.B.A2C.A.R.A.2250.EUR.N",
    "stopa": "izracunato"
   },
@@ -61,13 +88,12 @@
    "id": "neto_placa",
    "status": "zastarjelo",
    "zadnje_razdoblje": "2025-12",
-   "kasni_mjeseci": 11,
+   "kasni_mjeseci": 12,
    "izvor": "Statistika u nizu: place.xlsx",
    "stopa": "izracunato",
    "preskoceni_izvori": [
     "PxWeb: Zaposlenost i place: u bazi nije pronadena tablica s neto placom (0 tablica pregledano)",
-    "deflator indeks potrošačkih cijena (DZS): IPC nije pronaden (0 kandidata odbaceno)",
-    "deflator HICP (Eurostat): Expecting value: line 1 column 1 (char 0)"
+    "deflator indeks potrošačkih cijena (DZS): odstupa od HICP-a vise od 2 p.b. u prosjeku"
    ]
   }
  ]
