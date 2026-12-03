@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-01T23:19:25+00:00",
+ "azurirano": "2026-12-03T04:28:02+00:00",
  "uspjelo": 10,
  "zastarjelo": 1,
  "palo": 0,
@@ -15,8 +15,8 @@
   {
    "id": "maloprodaja",
    "status": "ok",
-   "zadnje_razdoblje": "2026-09",
-   "kasni_mjeseci": 3,
+   "zadnje_razdoblje": "2026-10",
+   "kasni_mjeseci": 2,
    "izvor": "sts_trtu_m",
    "stopa": "sluzbeno: sts_trtu_m"
   },
@@ -79,8 +79,8 @@
   {
    "id": "stambeni_krediti",
    "status": "ok",
-   "zadnje_razdoblje": "2026-09",
-   "kasni_mjeseci": 3,
+   "zadnje_razdoblje": "2026-10",
+   "kasni_mjeseci": 2,
    "izvor": "M.HR.B.A2C.A.R.A.2250.EUR.N",
    "stopa": "izracunato"
   },
