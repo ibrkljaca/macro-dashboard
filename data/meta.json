@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-04T05:39:36+00:00",
+ "azurirano": "2026-12-05T13:55:34+00:00",
  "uspjelo": 10,
  "zastarjelo": 1,
  "palo": 0,
@@ -93,7 +93,7 @@
    "stopa": "izracunato",
    "preskoceni_izvori": [
     "PxWeb: Zaposlenost i place: u bazi nije pronadena tablica s neto placom (0 tablica pregledano)",
-    "deflator indeks potrošačkih cijena (DZS): IPC nije pronaden (0 kandidata odbaceno)"
+    "deflator indeks potrošačkih cijena (DZS): odstupa od HICP-a vise od 2 p.b. u prosjeku"
    ]
   }
  ]
