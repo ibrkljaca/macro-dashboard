@@ -882,20 +882,17 @@
    "text": "Trgovina na malo"
   },
   {
-   "dbid": "Turizam",
-   "text": "Turizam"
+   "dbid": "Tržište rada",
+   "text": "Tržište rada"
   },
   {
-   "dbid": "Zaposlenost i plaće",
-   "text": "Zaposlenost i plaće"
+   "dbid": "Turizam",
+   "text": "Turizam"
   },
   {
    "dbid": "Znanost, tehnologija i informacijsko društvo",
    "text": "Znanost, tehnologija i informacijsko društvo"
   }
- ],
- "greske_pretrage": [
-  "Zaposlenost i plaće: HTTP Error 400: Bad Request"
  ],
  "place_katalog": [],
  "kontrola_prema_priopcenjima": {
@@ -1079,5 +1076,5 @@
    "do": "2026-10"
   }
  ],
- "vrijeme": "2026-12-08T16:05:37+00:00"
+ "vrijeme": "2026-12-09T18:34:41+00:00"
 }
