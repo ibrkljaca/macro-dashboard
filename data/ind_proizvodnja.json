@@ -5,9 +5,9 @@
  "izvor": "Eurostat",
  "jedinica": "indeks",
  "prikaz": "god_stopa",
- "zadnje_razdoblje": "2026-09",
- "zadnja_vrijednost": 7.0,
- "promjena": 1.8,
+ "zadnje_razdoblje": "2026-10",
+ "zadnja_vrijednost": 5.8,
+ "promjena": -1.2,
  "razine": [
   {
    "t": "2015-01",
@@ -572,6 +572,10 @@
   {
    "t": "2026-09",
    "v": 109.2
+  },
+  {
+   "t": "2026-10",
+   "v": 110.0
   }
  ],
  "god_stope": [
@@ -1138,6 +1142,10 @@
   {
    "t": "2026-09",
    "v": 7.0
+  },
+  {
+   "t": "2026-10",
+   "v": 5.8
   }
  ],
  "_dijagnostika": {
