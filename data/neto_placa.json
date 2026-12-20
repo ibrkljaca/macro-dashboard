@@ -2036,7 +2036,7 @@
   "podrijetlo_stope": "izracunato",
   "neuspjeli_izvori": [
    "PxWeb: Zaposlenost i place: u bazi nije pronadena tablica s neto placom (0 tablica pregledano)",
-   "deflator indeks potrošačkih cijena (DZS): odstupa od HICP-a vise od 2 p.b. u prosjeku"
+   "deflator indeks potrošačkih cijena (DZS): IPC nije pronaden (0 kandidata odbaceno)"
   ]
  }
 }
